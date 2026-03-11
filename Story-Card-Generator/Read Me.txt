@@ -1,0 +1,93 @@
+Story Card Generator (G-05)
+
+This tool generates a simple, shareable social media card for adoptable dogs.
+
+The goal is to create a visual card that a foster or rescue can quickly post on social media (Facebook, Instagram, text messages, etc.) without needing to design graphics manually.
+
+Purpose
+
+Most adopters discover dogs through social media before visiting listing sites.
+A story card allows a dog’s photo and story hook to travel easily across platforms.
+
+This tool takes a few inputs and produces a ready-to-share image.
+
+Features
+
+Upload a dog photo
+
+Enter dog name
+
+Enter a short hook line
+
+Enter rescue name
+
+Generate a preview card
+
+Export as PNG
+
+Supports two formats:
+
+1:1 (Instagram square)
+
+4:5 (portrait / stories)
+
+How to Use
+
+Open story-card-generator.html in a web browser.
+
+Upload a dog photo.
+
+Enter the dog’s name.
+
+Enter a short hook line (one sentence describing the dog).
+
+Enter the rescue name.
+
+Select the card format (1:1 or 4:5).
+
+Click Generate Card.
+
+Click Download PNG to save the image.
+
+Technology
+
+This tool is intentionally simple and requires no server.
+
+Plain HTML
+
+Vanilla JavaScript
+
+Canvas API for image generation
+
+Everything runs locally in the browser.
+
+Project Context
+
+This tool is part of the BCS (Behavior → Coaching → Story) toolset for improving dog adoption outcomes.
+
+It pairs with the Word Check Tool (G-04) which helps improve adoption description language.
+
+Typical workflow:
+
+Dog description → Word Check Tool → Refined story hook → Story Card Generator → Shareable social card
+
+File Structure
+
+story-card-generator/
+
+story-card-generator.html
+
+README.md
+
+Status
+
+Prototype complete.
+Future improvements may include:
+
+Photo URL support
+
+Multiple layout templates
+
+Automatic generation of both formats
+
+Text layout improvements
